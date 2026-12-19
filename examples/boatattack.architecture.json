@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "C# assembly dependencies",
+    "output": "boatattack.architecture.html"
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "Assembly-CSharp",
+      "type": "backend",
+      "label": "Assembly-CSharp",
+      "sublabel": "49 files"
+    },
+    {
+      "id": "Assembly-CSharp-Editor",
+      "type": "backend",
+      "label": "Assembly-CSharp-Editor",
+      "sublabel": "11 files"
+    },
+    {
+      "id": "WaterSystem",
+      "type": "backend",
+      "label": "WaterSystem",
+      "sublabel": "10 files"
+    },
+    {
+      "id": "WaterSystem-Editor",
+      "type": "backend",
+      "label": "WaterSystem.Editor",
+      "sublabel": "5 files"
+    },
+    {
+      "id": "NavMeshComponentsEditor",
+      "type": "backend",
+      "label": "NavMeshComponentsEditor",
+      "sublabel": "6 files"
+    },
+    {
+      "id": "NavMeshComponents",
+      "type": "backend",
+      "label": "NavMeshComponents",
+      "sublabel": "4 files"
+    },
+    {
+      "id": "UnityGFXTests-BoatAttack",
+      "type": "backend",
+      "label": "UnityGFXTests.BoatAttack",
+      "sublabel": "2 files"
+    },
+    {
+      "id": "UnityGFXTests-Editor-BoatAttack",
+      "type": "backend",
+      "label": "UnityGFXTests.Editor.BoatAttack",
+      "sublabel": "2 files"
+    }
+  ],
+  "connections": [
+    {
+      "id": "Assembly-CSharp-Editor--Assembly-CSharp",
+      "from": "Assembly-CSharp-Editor",
+      "to": "Assembly-CSharp",
+      "label": "16"
+    },
+    {
+      "id": "WaterSystem-Editor--WaterSystem",
+      "from": "WaterSystem-Editor",
+      "to": "WaterSystem",
+      "label": "7"
+    },
+    {
+      "id": "NavMeshComponentsEditor--NavMeshComponents",
+      "from": "NavMeshComponentsEditor",
+      "to": "NavMeshComponents",
+      "label": "6"
+    },
+    {
+      "id": "Assembly-CSharp--WaterSystem",
+      "from": "Assembly-CSharp",
+      "to": "WaterSystem",
+      "label": "4"
+    }
+  ]
+}

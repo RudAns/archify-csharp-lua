@@ -1,0 +1,14 @@
+{
+  "name": "archify-csharp-lua",
+  "version": "0.1.0",
+  "description": "C# and Lua dependency facts and module diagrams for Archify, from source alone: no compiler, Lua VM or network.",
+  "type": "module",
+  "license": "MIT",
+  "author": "RudAns",
+  "repository": { "type": "git", "url": "https://github.com/RudAns/archify-csharp-lua.git" },
+  "bin": { "archify-csharp-lua": "./bin/cli.mjs" },
+  "files": ["bin", "src", "schema", "docs", "README.md", "README.zh-CN.md", "LICENSE", "NOTICE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "keywords": ["archify", "csharp", "dotnet", "unity", "lua", "dependency-graph", "static-analysis"]
+}

@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "C# assembly dependencies (top 20 of 27)",
+    "output": "jellyfin.architecture.html",
+    "subtitle": "63 indirect dependencies omitted (A → C when A → B → C is shown); 1 lightest dependencies omitted"
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "MediaBrowser-Controller",
+      "type": "backend",
+      "label": "MediaBrowser.Controller",
+      "sublabel": "388 files"
+    },
+    {
+      "id": "MediaBrowser-Model",
+      "type": "backend",
+      "label": "MediaBrowser.Model",
+      "sublabel": "313 files"
+    },
+    {
+      "id": "Emby-Server-Implementations",
+      "type": "backend",
+      "label": "Emby.Server.Implementations",
+      "sublabel": "156 files"
+    },
+    {
+      "id": "MediaBrowser-Providers",
+      "type": "backend",
+      "label": "MediaBrowser.Providers",
+      "sublabel": "160 files"
+    },
+    {
+      "id": "Jellyfin-Api",
+      "type": "backend",
+      "label": "Jellyfin.Api",
+      "sublabel": "173 files"
+    },
+    {
+      "id": "Jellyfin-Server-Implementations",
+      "type": "backend",
+      "label": "Jellyfin.Server.Implementations",
+      "sublabel": "67 files"
+    },
+    {
+      "id": "Jellyfin-LiveTv",
+      "type": "backend",
+      "label": "Jellyfin.LiveTv",
+      "sublabel": "89 files"
+    },
+    {
+      "id": "Jellyfin-Database-Implementations",
+      "type": "backend",
+      "label": "Jellyfin.Database.Implementations",
+      "sublabel": "141 files"
+    },
+    {
+      "id": "Jellyfin-Data",
+      "type": "backend",
+      "label": "Jellyfin.Data",
+      "sublabel": "26 files"
+    },
+    {
+      "id": "jellyfin",
+      "type": "backend",
+      "label": "jellyfin",
+      "sublabel": "93 files"
+    },
+    {
+      "id": "MediaBrowser-Common",
+      "type": "backend",
+      "label": "MediaBrowser.Common",
+      "sublabel": "43 files"
+    },
+    {
+      "id": "MediaBrowser-XbmcMetadata",
+      "type": "backend",
+      "label": "MediaBrowser.XbmcMetadata",
+      "sublabel": "28 files"
+    },
+    {
+      "id": "MediaBrowser-LocalMetadata",
+      "type": "backend",
+      "label": "MediaBrowser.LocalMetadata",
+      "sublabel": "15 files"
+    },
+    {
+      "id": "MediaBrowser-MediaEncoding",
+      "type": "backend",
+      "label": "MediaBrowser.MediaEncoding",
+      "sublabel": "27 files"
+    },
+    {
+      "id": "Emby-Naming",
+      "type": "backend",
+      "label": "Emby.Naming",
+      "sublabel": "48 files"
+    },
+    {
+      "id": "Jellyfin-Extensions",
+      "type": "backend",
+      "label": "Jellyfin.Extensions",
+      "sublabel": "33 files"
+    },
+    {
+      "id": "Jellyfin-Drawing",
+      "type": "backend",
+      "label": "Jellyfin.Drawing",
+      "sublabel": "3 files"
+    },
+    {
+      "id": "Jellyfin-MediaEncoding-Hls",
+      "type": "backend",
+      "label": "Jellyfin.MediaEncoding.Hls",
+      "sublabel": "9 files"
+    },
+    {
+      "id": "Jellyfin-Networking",
+      "type": "backend",
+      "label": "Jellyfin.Networking",
+      "sublabel": "4 files"
+    },
+    {
+      "id": "Emby-Photos",
+      "type": "backend",
+      "label": "Emby.Photos",
+      "sublabel": "2 files"
+    }
+  ],
+  "connections": [
+    {
+      "id": "MediaBrowser-Providers--MediaBrowser-Controller",
+      "from": "MediaBrowser-Providers",
+      "to": "MediaBrowser-Controller",
+      "label": "852"
+    },
+    {
+      "id": "Jellyfin-LiveTv--MediaBrowser-Controller",
+      "from": "Jellyfin-LiveTv",
+      "to": "MediaBrowser-Controller",
+      "label": "260"
+    },
+    {
+      "id": "Jellyfin-Server-Implementations--MediaBrowser-Controller",
+      "from": "Jellyfin-Server-Implementations",
+      "to": "MediaBrowser-Controller",
+      "label": "211"
+    },
+    {
+      "id": "MediaBrowser-XbmcMetadata--MediaBrowser-Controller",
+      "from": "MediaBrowser-XbmcMetadata",
+      "to": "MediaBrowser-Controller",
+      "label": "189"
+    },
+    {
+      "id": "MediaBrowser-LocalMetadata--MediaBrowser-Controller",
+      "from": "MediaBrowser-LocalMetadata",
+      "to": "MediaBrowser-Controller",
+      "label": "97"
+    },
+    {
+      "id": "MediaBrowser-MediaEncoding--MediaBrowser-Controller",
+      "from": "MediaBrowser-MediaEncoding",
+      "to": "MediaBrowser-Controller",
+      "label": "39"
+    },
+    {
+      "id": "MediaBrowser-Model--Jellyfin-Data",
+      "from": "MediaBrowser-Model",
+      "to": "Jellyfin-Data",
+      "label": "34"
+    },
+    {
+      "id": "Emby-Server-Implementations--Jellyfin-Server-Implementations",
+      "from": "Emby-Server-Implementations",
+      "to": "Jellyfin-Server-Implementations",
+      "label": "22"
+    },
+    {
+      "id": "jellyfin--Emby-Server-Implementations",
+      "from": "jellyfin",
+      "to": "Emby-Server-Implementations",
+      "label": "22"
+    },
+    {
+      "id": "MediaBrowser-Controller--MediaBrowser-Common",
+      "from": "MediaBrowser-Controller",
+      "to": "MediaBrowser-Common",
+      "label": "22"
+    },
+    {
+      "id": "MediaBrowser-Common--MediaBrowser-Model",
+      "from": "MediaBrowser-Common",
+      "to": "MediaBrowser-Model",
+      "label": "19"
+    },
+    {
+      "id": "Jellyfin-Data--Jellyfin-Database-Implementations",
+      "from": "Jellyfin-Data",
+      "to": "Jellyfin-Database-Implementations",
+      "label": "14"
+    },
+    {
+      "id": "Emby-Server-Implementations--MediaBrowser-Providers",
+      "from": "Emby-Server-Implementations",
+      "to": "MediaBrowser-Providers",
+      "label": "13"
+    },
+    {
+      "id": "Emby-Naming--MediaBrowser-Model",
+      "from": "Emby-Naming",
+      "to": "MediaBrowser-Model",
+      "label": "12"
+    },
+    {
+      "id": "MediaBrowser-Providers--Emby-Naming",
+      "from": "MediaBrowser-Providers",
+      "to": "Emby-Naming",
+      "label": "12"
+    },
+    {
+      "id": "Jellyfin-Drawing--MediaBrowser-Controller",
+      "from": "Jellyfin-Drawing",
+      "to": "MediaBrowser-Controller",
+      "label": "12"
+    },
+    {
+      "id": "Emby-Photos--MediaBrowser-Controller",
+      "from": "Emby-Photos",
+      "to": "MediaBrowser-Controller",
+      "label": "9"
+    },
+    {
+      "id": "Jellyfin-MediaEncoding-Hls--MediaBrowser-Controller",
+      "from": "Jellyfin-MediaEncoding-Hls",
+      "to": "MediaBrowser-Controller",
+      "label": "8"
+    },
+    {
+      "id": "Emby-Server-Implementations--MediaBrowser-MediaEncoding",
+      "from": "Emby-Server-Implementations",
+      "to": "MediaBrowser-MediaEncoding",
+      "label": "7"
+    },
+    {
+      "id": "Emby-Server-Implementations--Jellyfin-Api",
+      "from": "Emby-Server-Implementations",
+      "to": "Jellyfin-Api",
+      "label": "5"
+    },
+    {
+      "id": "jellyfin--Jellyfin-LiveTv",
+      "from": "jellyfin",
+      "to": "Jellyfin-LiveTv",
+      "label": "3"
+    },
+    {
+      "id": "Emby-Server-Implementations--Jellyfin-Networking",
+      "from": "Emby-Server-Implementations",
+      "to": "Jellyfin-Networking",
+      "label": "2"
+    },
+    {
+      "id": "Emby-Server-Implementations--MediaBrowser-LocalMetadata",
+      "from": "Emby-Server-Implementations",
+      "to": "MediaBrowser-LocalMetadata",
+      "label": "2"
+    },
+    {
+      "id": "Jellyfin-Api--Jellyfin-MediaEncoding-Hls",
+      "from": "Jellyfin-Api",
+      "to": "Jellyfin-MediaEncoding-Hls",
+      "label": "2"
+    },
+    {
+      "id": "Jellyfin-Networking--MediaBrowser-Controller",
+      "from": "Jellyfin-Networking",
+      "to": "MediaBrowser-Controller",
+      "label": "2"
+    },
+    {
+      "id": "Emby-Server-Implementations--Jellyfin-Drawing",
+      "from": "Emby-Server-Implementations",
+      "to": "Jellyfin-Drawing",
+      "label": "1"
+    },
+    {
+      "id": "Emby-Server-Implementations--Emby-Photos",
+      "from": "Emby-Server-Implementations",
+      "to": "Emby-Photos",
+      "label": "1"
+    },
+    {
+      "id": "Emby-Server-Implementations--MediaBrowser-XbmcMetadata",
+      "from": "Emby-Server-Implementations",
+      "to": "MediaBrowser-XbmcMetadata",
+      "label": "1"
+    },
+    {
+      "id": "MediaBrowser-Model--Jellyfin-Extensions",
+      "from": "MediaBrowser-Model",
+      "to": "Jellyfin-Extensions",
+      "label": "1"
+    },
+    {
+      "id": "MediaBrowser-XbmcMetadata--Emby-Naming",
+      "from": "MediaBrowser-XbmcMetadata",
+      "to": "Emby-Naming",
+      "label": "1"
+    }
+  ]
+}

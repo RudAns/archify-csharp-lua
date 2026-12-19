@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Lua module dependencies (top 20 of 28)",
+    "output": "kong.architecture.html",
+    "subtitle": "80 lightest dependencies omitted"
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "kong-tools",
+      "type": "backend",
+      "label": "tools",
+      "sublabel": "39 files",
+      "explanation": "kong/tools"
+    },
+    {
+      "id": "kong-plugins",
+      "type": "backend",
+      "label": "plugins",
+      "sublabel": "236 files",
+      "explanation": "kong/plugins"
+    },
+    {
+      "id": "kong-db",
+      "type": "backend",
+      "label": "db",
+      "sublabel": "95 files",
+      "explanation": "kong/db"
+    },
+    {
+      "id": "kong",
+      "type": "backend",
+      "label": "kong",
+      "sublabel": "10 files"
+    },
+    {
+      "id": "kong-runloop",
+      "type": "backend",
+      "label": "runloop",
+      "sublabel": "26 files",
+      "explanation": "kong/runloop"
+    },
+    {
+      "id": "kong-cmd",
+      "type": "backend",
+      "label": "cmd",
+      "sublabel": "26 files",
+      "explanation": "kong/cmd"
+    },
+    {
+      "id": "kong-pdk",
+      "type": "backend",
+      "label": "pdk",
+      "sublabel": "24 files",
+      "explanation": "kong/pdk"
+    },
+    {
+      "id": "kong-clustering",
+      "type": "backend",
+      "label": "clustering",
+      "sublabel": "24 files",
+      "explanation": "kong/clustering"
+    },
+    {
+      "id": "kong-api",
+      "type": "backend",
+      "label": "api",
+      "sublabel": "20 files",
+      "explanation": "kong/api"
+    },
+    {
+      "id": "kong-llm",
+      "type": "backend",
+      "label": "llm",
+      "sublabel": "27 files",
+      "explanation": "kong/llm"
+    },
+    {
+      "id": "kong-conf_loader",
+      "type": "backend",
+      "label": "conf_loader",
+      "sublabel": "5 files",
+      "explanation": "kong/conf_loader"
+    },
+    {
+      "id": "kong-observability",
+      "type": "backend",
+      "label": "observability",
+      "sublabel": "28 files",
+      "explanation": "kong/observability"
+    },
+    {
+      "id": "kong-router",
+      "type": "backend",
+      "label": "router",
+      "sublabel": "8 files",
+      "explanation": "kong/router"
+    },
+    {
+      "id": "kong-resty",
+      "type": "backend",
+      "label": "resty",
+      "sublabel": "5 files",
+      "explanation": "kong/resty"
+    },
+    {
+      "id": "kong-dynamic_hook",
+      "type": "backend",
+      "label": "dynamic_hook",
+      "sublabel": "1 file",
+      "explanation": "kong/dynamic_hook"
+    },
+    {
+      "id": "kong-timing",
+      "type": "backend",
+      "label": "timing",
+      "sublabel": "7 files",
+      "explanation": "kong/timing"
+    },
+    {
+      "id": "kong-workspaces",
+      "type": "backend",
+      "label": "workspaces",
+      "sublabel": "1 file",
+      "explanation": "kong/workspaces"
+    },
+    {
+      "id": "kong-templates",
+      "type": "backend",
+      "label": "templates",
+      "sublabel": "10 files",
+      "explanation": "kong/templates"
+    },
+    {
+      "id": "kong-cache",
+      "type": "backend",
+      "label": "cache",
+      "sublabel": "2 files",
+      "explanation": "kong/cache"
+    },
+    {
+      "id": "kong-status",
+      "type": "backend",
+      "label": "status",
+      "sublabel": "2 files",
+      "explanation": "kong/status"
+    }
+  ],
+  "connections": [
+    {
+      "id": "kong-plugins--kong-tools",
+      "from": "kong-plugins",
+      "to": "kong-tools",
+      "label": "87"
+    },
+    {
+      "id": "kong-plugins--kong-db",
+      "from": "kong-plugins",
+      "to": "kong-db",
+      "label": "70"
+    },
+    {
+      "id": "kong-db--kong-tools",
+      "from": "kong-db",
+      "to": "kong-tools",
+      "label": "56"
+    },
+    {
+      "id": "kong-plugins--kong",
+      "from": "kong-plugins",
+      "to": "kong",
+      "label": "51"
+    },
+    {
+      "id": "kong-db--kong",
+      "from": "kong-db",
+      "to": "kong",
+      "label": "25"
+    },
+    {
+      "id": "kong-pdk--kong-tools",
+      "from": "kong-pdk",
+      "to": "kong-tools",
+      "label": "22"
+    },
+    {
+      "id": "kong-plugins--kong-llm",
+      "from": "kong-plugins",
+      "to": "kong-llm",
+      "label": "22"
+    },
+    {
+      "id": "kong-runloop--kong-tools",
+      "from": "kong-runloop",
+      "to": "kong-tools",
+      "label": "22"
+    },
+    {
+      "id": "kong-clustering--kong-tools",
+      "from": "kong-clustering",
+      "to": "kong-tools",
+      "label": "20"
+    },
+    {
+      "id": "kong-runloop--kong",
+      "from": "kong-runloop",
+      "to": "kong",
+      "label": "16"
+    },
+    {
+      "id": "kong-api--kong-tools",
+      "from": "kong-api",
+      "to": "kong-tools",
+      "label": "15"
+    },
+    {
+      "id": "kong-clustering--kong",
+      "from": "kong-clustering",
+      "to": "kong",
+      "label": "15"
+    },
+    {
+      "id": "kong-cmd--kong-conf_loader",
+      "from": "kong-cmd",
+      "to": "kong-conf_loader",
+      "label": "13"
+    },
+    {
+      "id": "kong-llm--kong-tools",
+      "from": "kong-llm",
+      "to": "kong-tools",
+      "label": "13"
+    },
+    {
+      "id": "kong-router--kong-tools",
+      "from": "kong-router",
+      "to": "kong-tools",
+      "label": "13"
+    },
+    {
+      "id": "kong--kong-tools",
+      "from": "kong",
+      "to": "kong-tools",
+      "label": "12"
+    },
+    {
+      "id": "kong-cmd--kong",
+      "from": "kong-cmd",
+      "to": "kong",
+      "label": "11"
+    },
+    {
+      "id": "kong-conf_loader--kong-tools",
+      "from": "kong-conf_loader",
+      "to": "kong-tools",
+      "label": "11"
+    },
+    {
+      "id": "kong-observability--kong-tools",
+      "from": "kong-observability",
+      "to": "kong-tools",
+      "label": "10"
+    },
+    {
+      "id": "kong-cmd--kong-templates",
+      "from": "kong-cmd",
+      "to": "kong-templates",
+      "label": "9"
+    }
+  ]
+}

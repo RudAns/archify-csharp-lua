@@ -1,0 +1,13 @@
+archify-csharp-lua
+
+The C# and Lua adapters (src/csharp, src/lua) were written for Archify Code
+Analysis on the feat/csharp-adapter branch of https://github.com/RudAns/archify
+(proposal: https://github.com/tt-a1i/archify/issues/1836).
+
+src/shared/{files,git,positions,glob,diagnostics}.mjs and
+schema/raw-facts.schema.json are copied from Archify Code Analysis
+(https://github.com/tt-a1i/archify, archify/modules/code-analysis), MIT License,
+Copyright (c) 2026 theshyfan. See LICENSE.
+
+Archify is not bundled. The diagram command writes Archify JSON IR; rendering
+it uses an Archify installation of your own.
