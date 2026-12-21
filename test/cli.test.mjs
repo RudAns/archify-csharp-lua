@@ -115,3 +115,22 @@ test('CLI: facts and diagram commands, language detection and errors', t => {
   assert.match(r.stderr, /extract\/no-sources/);
   assert.equal(run('nope').status, 2);
 });
+
+test('C# calls inside a type with an external base class keep the binding and carry an uncertainty marker', t => {
+  const root = fixture(t, {
+    'Game.csproj': '<Project Sdk="Microsoft.NET.Sdk" />',
+    'Player.cs': 'using UnityEngine;\nclass Player : MonoBehaviour { void Update() { Move(1); } void Move(int x) { } }\n',
+    'Buffer.cs': 'using System.IO;\nclass Buffer : MemoryStream { }\nclass Packet : Buffer { void Send() { Write(1); } void Write(int b) { } }\n',
+    'Plain.cs': 'using System;\nclass Plain : IDisposable { public void Dispose() { Close(); } void Close() { } }\nclass Base { protected void Log() { } }\nclass Child : Base { void Run() { Log(); } }\n',
+  });
+  const f = facts(root, 'csharp');
+  const call = name => {
+    const target = f.calls.find(c => c.target?.name === name);
+    assert.ok(target, `call to ${name} is bound`);
+    return target;
+  };
+  assert.deepEqual(call('Move').uncertainty, { reason: 'external-base-overloads', base: 'MonoBehaviour' });
+  assert.deepEqual(call('Write').uncertainty, { reason: 'external-base-overloads', base: 'MemoryStream' });
+  assert.equal(call('Close').uncertainty, undefined, 'IName bases are taken as interfaces');
+  assert.equal(call('Log').uncertainty, undefined, 'bases inside the analyzed source are visible');
+});
